@@ -133,6 +133,13 @@
     "CloudProvider": "Azure China"
   },
   {
+    "Subnet": "40.72.51.16/28",
+    "Region": "chinanorth3",
+    "Service": "PowerBI",
+    "SubnetSize": "28",
+    "CloudProvider": "Azure China"
+  },
+  {
     "Subnet": "40.162.71.96/30",
     "Region": "chinanorth3",
     "Service": "PowerBI",
@@ -1803,6 +1810,13 @@
     "Region": "chinanorth2",
     "Service": "PowerPlatformInfra",
     "SubnetSize": "32",
+    "CloudProvider": "Azure China"
+  },
+  {
+    "Subnet": "40.162.135.208/28",
+    "Region": "chinanorth2",
+    "Service": "PowerBI",
+    "SubnetSize": "28",
     "CloudProvider": "Azure China"
   },
   {
@@ -4683,6 +4697,13 @@
     "CloudProvider": "Azure China"
   },
   {
+    "Subnet": "40.72.57.144/28",
+    "Region": "chinaeast3",
+    "Service": "PowerBI",
+    "SubnetSize": "28",
+    "CloudProvider": "Azure China"
+  },
+  {
     "Subnet": "40.162.57.76/30",
     "Region": "chinaeast3",
     "Service": "PowerBI",
@@ -5751,6 +5772,13 @@
     "Region": "chinaeast2",
     "Service": "PowerPlatformInfra",
     "SubnetSize": "29",
+    "CloudProvider": "Azure China"
+  },
+  {
+    "Subnet": "40.162.180.96/28",
+    "Region": "chinaeast2",
+    "Service": "PowerBI",
+    "SubnetSize": "28",
     "CloudProvider": "Azure China"
   },
   {

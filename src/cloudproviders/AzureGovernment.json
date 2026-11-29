@@ -455,6 +455,34 @@
     "CloudProvider": "Azure Government"
   },
   {
+    "Subnet": "57.17.106.149/32",
+    "Region": "usgovvirginia",
+    "Service": "PowerBI",
+    "SubnetSize": "32",
+    "CloudProvider": "Azure Government"
+  },
+  {
+    "Subnet": "57.17.106.150/31",
+    "Region": "usgovvirginia",
+    "Service": "PowerBI",
+    "SubnetSize": "31",
+    "CloudProvider": "Azure Government"
+  },
+  {
+    "Subnet": "57.17.109.40/30",
+    "Region": "usgovvirginia",
+    "Service": "PowerBI",
+    "SubnetSize": "30",
+    "CloudProvider": "Azure Government"
+  },
+  {
+    "Subnet": "57.17.109.64/27",
+    "Region": "usgovvirginia",
+    "Service": "PowerBI",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure Government"
+  },
+  {
     "Subnet": "20.140.90.136/29",
     "Region": "usgovvirginia",
     "Service": "MicrosoftContainerRegistry",
@@ -4893,6 +4921,13 @@
     "CloudProvider": "Azure Government"
   },
   {
+    "Subnet": "57.17.192.0/19",
+    "Region": "usgovvirginia",
+    "Service": "",
+    "SubnetSize": "19",
+    "CloudProvider": "Azure Government"
+  },
+  {
     "Subnet": "62.10.0.0/17",
     "Region": "usgovvirginia",
     "Service": "",
@@ -5328,6 +5363,27 @@
   },
   {
     "Subnet": "51.54.198.48/28",
+    "Region": "usgovtexas",
+    "Service": "PowerBI",
+    "SubnetSize": "28",
+    "CloudProvider": "Azure Government"
+  },
+  {
+    "Subnet": "57.17.76.40/29",
+    "Region": "usgovtexas",
+    "Service": "PowerBI",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure Government"
+  },
+  {
+    "Subnet": "57.17.76.96/27",
+    "Region": "usgovtexas",
+    "Service": "PowerBI",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure Government"
+  },
+  {
+    "Subnet": "57.17.77.0/28",
     "Region": "usgovtexas",
     "Service": "PowerBI",
     "SubnetSize": "28",
@@ -10892,6 +10948,13 @@
     "CloudProvider": "Azure Government"
   },
   {
+    "Subnet": "52.181.74.208/28",
+    "Region": "usdodeast",
+    "Service": "PowerBI",
+    "SubnetSize": "28",
+    "CloudProvider": "Azure Government"
+  },
+  {
     "Subnet": "52.126.202.56/29",
     "Region": "usdodeast",
     "Service": "MicrosoftContainerRegistry",
@@ -12104,6 +12167,13 @@
   },
   {
     "Subnet": "20.159.234.240/28",
+    "Region": "usdodcentral",
+    "Service": "PowerBI",
+    "SubnetSize": "28",
+    "CloudProvider": "Azure Government"
+  },
+  {
+    "Subnet": "57.17.41.64/28",
     "Region": "usdodcentral",
     "Service": "PowerBI",
     "SubnetSize": "28",
