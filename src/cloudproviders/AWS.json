@@ -4221,6 +4221,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "15.248.208.64/26",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "26",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "18.116.0.0/14",
     "Region": "us-east-2",
     "Service": "AMAZON",
@@ -5275,6 +5282,13 @@
     "Region": "eu-west-2",
     "Service": "AMAZON",
     "SubnetSize": "24",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "15.248.200.0/26",
+    "Region": "ap-south-1",
+    "Service": "AMAZON",
+    "SubnetSize": "26",
     "CloudProvider": "AWS"
   },
   {
@@ -26005,6 +26019,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "15.248.208.128/26",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "26",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "18.34.48.0/20",
     "Region": "us-west-2",
     "Service": "AMAZON",
@@ -31084,6 +31105,13 @@
     "Region": "ap-northeast-1",
     "Service": "AMAZON",
     "SubnetSize": "24",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "15.248.208.0/26",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "26",
     "CloudProvider": "AWS"
   },
   {
@@ -55111,6 +55139,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "40.35.0.0/16",
+    "Region": "ap-southeast-2",
+    "Service": "EC2",
+    "SubnetSize": "16",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "64.66.161.0/24",
     "Region": "ap-south-2",
     "Service": "EC2",
@@ -57682,6 +57717,13 @@
   {
     "Subnet": "35.152.0.0/16",
     "Region": "eu-south-1",
+    "Service": "EC2",
+    "SubnetSize": "16",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "40.32.0.0/16",
+    "Region": "ap-southeast-2",
     "Service": "EC2",
     "SubnetSize": "16",
     "CloudProvider": "AWS"
