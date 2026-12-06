@@ -3381,6 +3381,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.45.144.0/20",
+    "Region": "sa-west-1",
+    "Service": "AMAZON",
+    "SubnetSize": "20",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "15.221.36.0/22",
     "Region": "ap-southeast-1",
     "Service": "AMAZON",
@@ -6941,6 +6948,13 @@
     "Region": "us-west-1",
     "Service": "AMAZON",
     "SubnetSize": "26",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "16.21.104.0/22",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "22",
     "CloudProvider": "AWS"
   },
   {
@@ -13724,6 +13738,13 @@
     "Region": "ap-southeast-1",
     "Service": "AMAZON",
     "SubnetSize": "19",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "51.0.248.0/24",
+    "Region": "eusc-de-east-1",
+    "Service": "AMAZON",
+    "SubnetSize": "24",
     "CloudProvider": "AWS"
   },
   {
@@ -24367,6 +24388,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.100.0/22",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "23.228.198.0/24",
     "Region": "GLOBAL",
     "Service": "AMAZON",
@@ -25253,6 +25281,13 @@
     "Region": "us-east-1",
     "Service": "AMAZON",
     "SubnetSize": "24",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "15.248.192.0/31",
+    "Region": "us-south-1",
+    "Service": "AMAZON",
+    "SubnetSize": "31",
     "CloudProvider": "AWS"
   },
   {
@@ -32249,6 +32284,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "103.14.4.0/23",
+    "Region": "us-east-2",
+    "Service": "AMAZON",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "150.222.15.127/32",
     "Region": "us-east-1",
     "Service": "AMAZON",
@@ -33803,6 +33845,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.108.0/22",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "16.59.0.0/16",
     "Region": "us-east-2",
     "Service": "AMAZON",
@@ -35245,6 +35294,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.96.0/22",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "52.18.0.0/15",
     "Region": "eu-west-1",
     "Service": "AMAZON",
@@ -36523,6 +36579,13 @@
     "Region": "ap-southeast-1",
     "Service": "AMAZON",
     "SubnetSize": "16",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "64.113.200.0/21",
+    "Region": "us-west-2",
+    "Service": "AMAZON",
+    "SubnetSize": "21",
     "CloudProvider": "AWS"
   },
   {
@@ -39855,6 +39918,13 @@
     "Region": "ap-southeast-3",
     "Service": "AMAZON",
     "SubnetSize": "26",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "15.233.42.0/23",
+    "Region": "ap-southeast-3",
+    "Service": "AMAZON",
+    "SubnetSize": "23",
     "CloudProvider": "AWS"
   },
   {
@@ -43701,6 +43771,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.104.0/22",
+    "Region": "us-west-2",
+    "Service": "S3",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "3.5.196.0/22",
     "Region": "ap-east-2",
     "Service": "S3",
@@ -44730,6 +44807,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.100.0/22",
+    "Region": "us-west-2",
+    "Service": "S3",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "52.95.191.0/24",
     "Region": "eu-west-2",
     "Service": "S3",
@@ -45262,6 +45346,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.108.0/22",
+    "Region": "us-west-2",
+    "Service": "S3",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "52.219.152.0/22",
     "Region": "ap-northeast-1",
     "Service": "S3",
@@ -45329,6 +45420,13 @@
     "Region": "eu-central-1",
     "Service": "S3",
     "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "16.21.96.0/22",
+    "Region": "us-west-2",
+    "Service": "S3",
+    "SubnetSize": "22",
     "CloudProvider": "AWS"
   },
   {
@@ -49028,6 +49126,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.45.144.0/20",
+    "Region": "sa-west-1",
+    "Service": "EC2",
+    "SubnetSize": "20",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "46.51.192.0/20",
     "Region": "eu-west-1",
     "Service": "EC2",
@@ -50334,6 +50439,13 @@
     "Region": "us-east-1",
     "Service": "EC2",
     "SubnetSize": "24",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "16.21.104.0/22",
+    "Region": "us-west-2",
+    "Service": "EC2",
+    "SubnetSize": "22",
     "CloudProvider": "AWS"
   },
   {
@@ -52756,6 +52868,13 @@
     "Region": "ap-southeast-1",
     "Service": "EC2",
     "SubnetSize": "19",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "51.0.248.0/24",
+    "Region": "eusc-de-east-1",
+    "Service": "EC2",
+    "SubnetSize": "24",
     "CloudProvider": "AWS"
   },
   {
@@ -56539,6 +56658,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.100.0/22",
+    "Region": "us-west-2",
+    "Service": "EC2",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "23.228.198.0/24",
     "Region": "GLOBAL",
     "Service": "EC2",
@@ -59136,6 +59262,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "103.14.4.0/23",
+    "Region": "us-east-2",
+    "Service": "EC2",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "198.41.100.0/24",
     "Region": "us-east-1",
     "Service": "EC2",
@@ -59658,6 +59791,13 @@
     "Region": "eu-north-1",
     "Service": "EC2",
     "SubnetSize": "24",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "16.21.108.0/22",
+    "Region": "us-west-2",
+    "Service": "EC2",
+    "SubnetSize": "22",
     "CloudProvider": "AWS"
   },
   {
@@ -60200,6 +60340,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "16.21.96.0/22",
+    "Region": "us-west-2",
+    "Service": "EC2",
+    "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "52.18.0.0/15",
     "Region": "eu-west-1",
     "Service": "EC2",
@@ -60582,6 +60729,13 @@
     "Region": "ap-southeast-1",
     "Service": "EC2",
     "SubnetSize": "16",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "64.113.200.0/21",
+    "Region": "us-west-2",
+    "Service": "EC2",
+    "SubnetSize": "21",
     "CloudProvider": "AWS"
   },
   {
@@ -64757,6 +64911,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.43.131.0/25",
+    "Region": "af-south-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "16.162.162.96/29",
     "Region": "ap-east-1",
     "Service": "CODEBUILD",
@@ -64764,10 +64925,24 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.45.4.0/25",
+    "Region": "ap-east-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "13.112.191.184/29",
     "Region": "ap-northeast-1",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "3.44.158.128/25",
+    "Region": "ap-northeast-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64792,6 +64967,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.43.10.128/25",
+    "Region": "ap-northeast-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "15.152.24.128/29",
     "Region": "ap-northeast-3",
     "Service": "CODEBUILD",
@@ -64799,10 +64981,24 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.96.19.0/25",
+    "Region": "ap-northeast-3",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "13.127.70.136/29",
     "Region": "ap-south-1",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.96.235.128/25",
+    "Region": "ap-south-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64820,10 +65016,24 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.99.164.0/25",
+    "Region": "ap-south-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "13.213.75.224/29",
     "Region": "ap-southeast-1",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.99.32.128/25",
+    "Region": "ap-southeast-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64841,6 +65051,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.98.207.0/25",
+    "Region": "ap-southeast-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "3.26.127.24/29",
     "Region": "ap-southeast-2",
     "Service": "CODEBUILD",
@@ -64855,10 +65072,31 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.98.101.128/25",
+    "Region": "ap-southeast-3",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "16.50.248.32/28",
     "Region": "ap-southeast-4",
     "Service": "CODEBUILD",
     "SubnetSize": "28",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.99.194.128/25",
+    "Region": "ap-southeast-4",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.97.65.128/25",
+    "Region": "ap-southeast-5",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64876,10 +65114,31 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "5.60.33.128/25",
+    "Region": "ap-southeast-6",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.97.82.128/25",
+    "Region": "ap-southeast-7",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "43.209.155.112/28",
     "Region": "ap-southeast-7",
     "Service": "CODEBUILD",
     "SubnetSize": "28",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.99.9.128/25",
+    "Region": "ca-central-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64894,6 +65153,13 @@
     "Region": "ca-central-1",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "3.40.10.128/25",
+    "Region": "eu-central-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64918,6 +65184,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.98.226.128/25",
+    "Region": "eu-central-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "13.48.4.192/29",
     "Region": "eu-north-1",
     "Service": "CODEBUILD",
@@ -64929,6 +65202,13 @@
     "Region": "eu-north-1",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.99.103.128/25",
+    "Region": "eu-north-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64946,6 +65226,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.99.212.0/25",
+    "Region": "eu-south-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "18.100.209.192/28",
     "Region": "eu-south-2",
     "Service": "CODEBUILD",
@@ -64953,10 +65240,24 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.96.197.0/25",
+    "Region": "eu-south-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "3.251.148.120/29",
     "Region": "eu-west-1",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "3.40.146.128/25",
+    "Region": "eu-west-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -64974,6 +65275,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.41.22.0/25",
+    "Region": "eu-west-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "35.176.92.32/29",
     "Region": "eu-west-2",
     "Service": "CODEBUILD",
@@ -64988,10 +65296,24 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "18.98.68.128/25",
+    "Region": "eu-west-3",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "52.47.73.72/29",
     "Region": "eu-west-3",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.96.161.128/25",
+    "Region": "il-central-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -65030,6 +65352,20 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.44.196.128/25",
+    "Region": "sa-east-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "3.41.224.0/25",
+    "Region": "us-east-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "34.228.4.208/28",
     "Region": "us-east-1",
     "Service": "CODEBUILD",
@@ -65058,6 +65394,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "3.43.80.0/25",
+    "Region": "us-east-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "52.15.247.208/29",
     "Region": "us-east-2",
     "Service": "CODEBUILD",
@@ -65076,6 +65419,20 @@
     "Region": "us-west-1",
     "Service": "CODEBUILD",
     "SubnetSize": "29",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "3.42.16.128/25",
+    "Region": "us-west-1",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "18.98.52.0/25",
+    "Region": "us-west-2",
+    "Service": "CODEBUILD",
+    "SubnetSize": "25",
     "CloudProvider": "AWS"
   },
   {
@@ -71855,6 +72212,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "51.72.40.0/25",
+    "Region": "eusc-de-east-1",
+    "Service": "EFS",
+    "SubnetSize": "25",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "51.72.56.0/22",
     "Region": "eusc-de-east-1",
     "Service": "EFS",
@@ -71957,6 +72321,13 @@
     "Region": "ap-northeast-1",
     "Service": "EFS",
     "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "13.197.174.0/23",
+    "Region": "ap-northeast-1",
+    "Service": "EFS",
+    "SubnetSize": "23",
     "CloudProvider": "AWS"
   },
   {
@@ -72461,6 +72832,27 @@
     "Region": "us-east-1",
     "Service": "EFS",
     "SubnetSize": "22",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "32.202.232.0/23",
+    "Region": "us-east-1",
+    "Service": "EFS",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "32.202.234.0/23",
+    "Region": "us-east-1",
+    "Service": "EFS",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "13.185.168.0/23",
+    "Region": "us-east-2",
+    "Service": "EFS",
+    "SubnetSize": "23",
     "CloudProvider": "AWS"
   },
   {
