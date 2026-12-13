@@ -5789,6 +5789,13 @@
     "CloudProvider": "Digital Ocean"
   },
   {
+    "Subnet": "168.144.200.0/22",
+    "Region": "Amsterdam",
+    "Service": "",
+    "SubnetSize": "22",
+    "CloudProvider": "Digital Ocean"
+  },
+  {
     "Subnet": "168.144.208.0/20",
     "Region": "Bangalore",
     "Service": "",
