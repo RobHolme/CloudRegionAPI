@@ -5,12 +5,8 @@ import dns from 'node:dns';
 // Description: Return true if the parameter matches the pattern of an IPv4 Address  
 //-----------------------------
 export function TestIPv4Address(IpAddress: string): boolean {
-    var ip4RegEx: RegExp = new RegExp('^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$')
-
-    if (ip4RegEx.test(IpAddress)) {
-        return true;
-    }
-    return false;
+    const ip4RegEx: RegExp = /^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/;
+    return ip4RegEx.test(IpAddress);
 }
 
 //-----------------------------
@@ -18,12 +14,8 @@ export function TestIPv4Address(IpAddress: string): boolean {
 // Description: Return true if the parameter matches the pattern of an IPv4 subnet (CIDR notation)  
 //-----------------------------
 export function TestIPv4Subnet(IpSubnet: string): boolean {
-    var ip4SubnetRegEx: RegExp = new RegExp('^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)/[0-9]{1,2}$')
-
-    if (ip4SubnetRegEx.test(IpSubnet)) {
-        return true;
-    }
-    return false;
+    const ip4SubnetRegEx: RegExp = /^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\/(3[0-2]|[12]?[0-9])$/;
+    return ip4SubnetRegEx.test(IpSubnet);
 }
 
 //-----------------------------

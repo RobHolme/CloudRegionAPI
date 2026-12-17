@@ -5,6 +5,7 @@
   "scripts": {
     "build": "tsc && npm run copy-files && npm run create-build-date-file",
     "serve": "node release/index.js",
+    "test": "npm run build && node --test tests/*.test.js",
     "copy-files": "copyfiles-ng -u 2 ./src/cloudproviders/*.json ./release/cloudproviders && copyfiles-ng -u 2 ./src/html/* ./release/html && copyfiles-ng -u 2 ./src/images/*.ico ./release/images",
     "create-build-date-file": "node build-date.js"
   },

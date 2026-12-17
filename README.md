@@ -255,6 +255,15 @@ IP ranges and region details for each cloud provider are sourced from:
 
 # Build / Run Options
 
+## Run tests
+
+Run the test suite with:
+```bash
+npm test
+```
+
+This builds the application and runs the Node.js built-in test runner against the IP utilities and API routes. Node.js 18 or newer is required.
+
 ## Option 1: Build and run via local node.js environment
 ### Clone the repo
 ```
@@ -278,6 +287,9 @@ Requires powershell 7 (or greater) to run the script. If building on Windows, do
 
 ### Build
 ```$ node --run build```
+
+### test
+```$ node --run test```
 
 ### Run
 ```$ node --run serve```
