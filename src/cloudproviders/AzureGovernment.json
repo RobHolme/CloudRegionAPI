@@ -3388,6 +3388,13 @@
     "CloudProvider": "Azure Government"
   },
   {
+    "Subnet": "57.17.110.120/29",
+    "Region": "usgovvirginia",
+    "Service": "AzureMonitor",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure Government"
+  },
+  {
     "Subnet": "20.140.91.64/28",
     "Region": "usgovvirginia",
     "Service": "AzureMachineLearning",
