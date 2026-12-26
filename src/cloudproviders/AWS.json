@@ -1463,6 +1463,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "103.14.5.0/24",
+    "Region": "GLOBAL",
+    "Service": "AMAZON",
+    "SubnetSize": "24",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "150.222.52.224/27",
     "Region": "ap-southeast-5",
     "Service": "AMAZON",
@@ -5401,6 +5408,13 @@
     "Region": "ap-south-1",
     "Service": "AMAZON",
     "SubnetSize": "16",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "103.14.4.0/24",
+    "Region": "GLOBAL",
+    "Service": "AMAZON",
+    "SubnetSize": "24",
     "CloudProvider": "AWS"
   },
   {
@@ -26642,13 +26656,6 @@
     "CloudProvider": "AWS"
   },
   {
-    "Subnet": "1.178.86.0/24",
-    "Region": "ap-southeast-3",
-    "Service": "AMAZON",
-    "SubnetSize": "24",
-    "CloudProvider": "AWS"
-  },
-  {
     "Subnet": "1.178.172.0/23",
     "Region": "GLOBAL",
     "Service": "AMAZON",
@@ -40593,6 +40600,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "43.211.168.0/23",
+    "Region": "ap-southeast-7",
+    "Service": "AMAZON",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "15.156.212.0/22",
     "Region": "ca-central-1",
     "Service": "AMAZON",
@@ -42225,6 +42239,13 @@
   },
   {
     "Subnet": "83.161.62.0/23",
+    "Region": "sa-west-1",
+    "Service": "AMAZON",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "83.161.70.0/23",
     "Region": "sa-west-1",
     "Service": "AMAZON",
     "SubnetSize": "23",
@@ -57813,13 +57834,6 @@
     "CloudProvider": "AWS"
   },
   {
-    "Subnet": "1.178.86.0/24",
-    "Region": "ap-southeast-3",
-    "Service": "EC2",
-    "SubnetSize": "24",
-    "CloudProvider": "AWS"
-  },
-  {
     "Subnet": "3.2.106.0/24",
     "Region": "us-west-2",
     "Service": "EC2",
@@ -63588,6 +63602,13 @@
     "CloudProvider": "AWS"
   },
   {
+    "Subnet": "103.14.5.0/24",
+    "Region": "GLOBAL",
+    "Service": "GLOBALACCELERATOR",
+    "SubnetSize": "24",
+    "CloudProvider": "AWS"
+  },
+  {
     "Subnet": "35.34.105.0/24",
     "Region": "eu-west-3",
     "Service": "GLOBALACCELERATOR",
@@ -63669,6 +63690,13 @@
     "Region": "GLOBAL",
     "Service": "GLOBALACCELERATOR",
     "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "103.14.4.0/24",
+    "Region": "GLOBAL",
+    "Service": "GLOBALACCELERATOR",
+    "SubnetSize": "24",
     "CloudProvider": "AWS"
   },
   {
@@ -73319,6 +73347,20 @@
   },
   {
     "Subnet": "32.202.234.0/23",
+    "Region": "us-east-1",
+    "Service": "EFS",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "32.203.38.0/23",
+    "Region": "us-east-1",
+    "Service": "EFS",
+    "SubnetSize": "23",
+    "CloudProvider": "AWS"
+  },
+  {
+    "Subnet": "32.203.40.0/23",
     "Region": "us-east-1",
     "Service": "EFS",
     "SubnetSize": "23",
