@@ -994,6 +994,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "57.163.128.0/23",
+    "Region": "westus3",
+    "Service": "AzureStorage",
+    "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "135.130.54.0/23",
     "Region": "westus3",
     "Service": "AzureStorage",
@@ -3038,6 +3045,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.157.0.0/17",
+    "Region": "westus3",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "13.105.66.32/27",
     "Region": "westus3",
     "Service": "",
@@ -3710,45 +3724,24 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.131.0/26",
+    "Subnet": "57.157.131.0/25",
+    "Region": "westus3",
+    "Service": "",
+    "SubnetSize": "25",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.157.131.128/26",
     "Region": "westus3",
     "Service": "",
     "SubnetSize": "26",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.131.64/27",
-    "Region": "westus3",
-    "Service": "",
-    "SubnetSize": "27",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.131.96/28",
-    "Region": "westus3",
-    "Service": "",
-    "SubnetSize": "28",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.131.112/29",
-    "Region": "westus3",
-    "Service": "",
-    "SubnetSize": "29",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.131.120/30",
+    "Subnet": "57.157.131.192/30",
     "Region": "westus3",
     "Service": "",
     "SubnetSize": "30",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.131.124/31",
-    "Region": "westus3",
-    "Service": "",
-    "SubnetSize": "31",
     "CloudProvider": "Azure"
   },
   {
@@ -3802,6 +3795,13 @@
   },
   {
     "Subnet": "145.190.62.0/24",
+    "Region": "westus3",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "145.190.90.0/24",
     "Region": "westus3",
     "Service": "",
     "SubnetSize": "24",
@@ -6077,6 +6077,13 @@
   },
   {
     "Subnet": "57.163.72.0/23",
+    "Region": "westus2",
+    "Service": "AzureStorage",
+    "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.163.126.0/23",
     "Region": "westus2",
     "Service": "AzureStorage",
     "SubnetSize": "23",
@@ -10192,21 +10199,14 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.176.0/27",
+    "Subnet": "57.157.176.0/25",
     "Region": "westus2",
     "Service": "",
-    "SubnetSize": "27",
+    "SubnetSize": "25",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.176.32/30",
-    "Region": "westus2",
-    "Service": "",
-    "SubnetSize": "30",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.176.36/31",
+    "Subnet": "57.157.176.128/31",
     "Region": "westus2",
     "Service": "",
     "SubnetSize": "31",
@@ -18589,6 +18589,20 @@
     "Region": "westus",
     "Service": "",
     "SubnetSize": "20",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "40.81.97.158/32",
+    "Region": "westus",
+    "Service": "",
+    "SubnetSize": "32",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "40.81.97.161/32",
+    "Region": "westus",
+    "Service": "",
+    "SubnetSize": "32",
     "CloudProvider": "Azure"
   },
   {
@@ -27769,6 +27783,34 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "72.145.145.176/29",
+    "Region": "westeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "72.145.146.64/27",
+    "Region": "westeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "72.145.146.152/29",
+    "Region": "westeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "72.145.146.192/27",
+    "Region": "westeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "128.251.169.0/24",
     "Region": "westeurope",
     "Service": "AzureSecurityCenter",
@@ -31532,6 +31574,20 @@
     "Region": "westeurope",
     "Service": "",
     "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "40.81.97.157/32",
+    "Region": "westeurope",
+    "Service": "",
+    "SubnetSize": "32",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "40.81.97.160/32",
+    "Region": "westeurope",
+    "Service": "",
+    "SubnetSize": "32",
     "CloudProvider": "Azure"
   },
   {
@@ -48888,6 +48944,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "57.157.41.100/31",
+    "Region": "uksouth",
+    "Service": "",
+    "SubnetSize": "31",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "57.171.123.0/24",
     "Region": "uksouth",
     "Service": "",
@@ -64526,6 +64589,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.166.0.0/17",
+    "Region": "swedencentral",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "9.223.0.0/16",
     "Region": "swedencentral",
     "Service": "",
@@ -65492,6 +65562,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.237.0/24",
+    "Region": "swedencentral",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "52.253.187.0/24",
     "Region": "swedencentral",
     "Service": "",
@@ -65527,17 +65604,10 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.188.192/30",
+    "Subnet": "57.157.188.192/29",
     "Region": "swedencentral",
     "Service": "",
-    "SubnetSize": "30",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.188.196/31",
-    "Region": "swedencentral",
-    "Service": "",
-    "SubnetSize": "31",
+    "SubnetSize": "29",
     "CloudProvider": "Azure"
   },
   {
@@ -67144,31 +67214,17 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.146.0/25",
+    "Subnet": "40.120.146.0/24",
     "Region": "spaincentral",
     "Service": "",
-    "SubnetSize": "25",
+    "SubnetSize": "24",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.146.128/26",
+    "Subnet": "40.120.147.0/30",
     "Region": "spaincentral",
     "Service": "",
-    "SubnetSize": "26",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "40.120.146.192/28",
-    "Region": "spaincentral",
-    "Service": "",
-    "SubnetSize": "28",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "40.120.146.208/31",
-    "Region": "spaincentral",
-    "Service": "",
-    "SubnetSize": "31",
+    "SubnetSize": "30",
     "CloudProvider": "Azure"
   },
   {
@@ -72912,6 +72968,20 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "57.163.130.0/23",
+    "Region": "southeastus5",
+    "Service": "AzureStorage",
+    "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.163.132.0/23",
+    "Region": "southeastus5",
+    "Service": "AzureStorage",
+    "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "135.130.8.0/23",
     "Region": "southeastus5",
     "Service": "AzureStorage",
@@ -72930,6 +73000,13 @@
     "Region": "southeastus5",
     "Service": "AzureStorage",
     "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "145.190.215.0/24",
+    "Region": "southeastus5",
+    "Service": "AzureStorage",
+    "SubnetSize": "24",
     "CloudProvider": "Azure"
   },
   {
@@ -73399,6 +73476,13 @@
     "Region": "southeastus5",
     "Service": "",
     "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.157.22.120/30",
+    "Region": "southeastus5",
+    "Service": "",
+    "SubnetSize": "30",
     "CloudProvider": "Azure"
   },
   {
@@ -86926,6 +87010,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.149.128.0/17",
+    "Region": "southcentralus",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "13.65.0.0/16",
     "Region": "southcentralus",
     "Service": "",
@@ -89040,31 +89131,24 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.77.0/26",
+    "Subnet": "57.157.77.0/25",
     "Region": "southcentralus",
     "Service": "",
-    "SubnetSize": "26",
+    "SubnetSize": "25",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.77.64/27",
+    "Subnet": "57.157.77.128/28",
     "Region": "southcentralus",
     "Service": "",
-    "SubnetSize": "27",
+    "SubnetSize": "28",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.77.96/29",
+    "Subnet": "57.157.77.144/29",
     "Region": "southcentralus",
     "Service": "",
     "SubnetSize": "29",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.77.104/30",
-    "Region": "southcentralus",
-    "Service": "",
-    "SubnetSize": "30",
     "CloudProvider": "Azure"
   },
   {
@@ -107618,6 +107702,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "4.208.161.200/29",
+    "Region": "northeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "13.69.233.64/27",
     "Region": "northeurope",
     "Service": "AzureSecurityCenter",
@@ -107636,6 +107727,20 @@
     "Region": "northeurope",
     "Service": "AzureSecurityCenter",
     "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "72.145.20.40/29",
+    "Region": "northeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "72.145.66.32/27",
+    "Region": "northeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
     "CloudProvider": "Azure"
   },
   {
@@ -107664,6 +107769,13 @@
     "Region": "northeurope",
     "Service": "AzureSecurityCenter",
     "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "172.129.202.160/27",
+    "Region": "northeurope",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
     "CloudProvider": "Azure"
   },
   {
@@ -110681,6 +110793,20 @@
     "Region": "northeurope",
     "Service": "",
     "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "40.81.97.156/32",
+    "Region": "northeurope",
+    "Service": "",
+    "SubnetSize": "32",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "40.81.97.159/32",
+    "Region": "northeurope",
+    "Service": "",
+    "SubnetSize": "32",
     "CloudProvider": "Azure"
   },
   {
@@ -114296,6 +114422,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "145.190.214.0/24",
+    "Region": "northcentralus",
+    "Service": "AzureStorage",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "157.56.216.0/26",
     "Region": "northcentralus",
     "Service": "AzureStorage",
@@ -116092,6 +116225,13 @@
     "Region": "northcentralus",
     "Service": "",
     "SubnetSize": "25",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "9.164.128.0/17",
+    "Region": "northcentralus",
+    "Service": "",
+    "SubnetSize": "17",
     "CloudProvider": "Azure"
   },
   {
@@ -122010,17 +122150,17 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.170.64/30",
+    "Subnet": "40.120.170.64/29",
     "Region": "malaysiawest",
     "Service": "",
-    "SubnetSize": "30",
+    "SubnetSize": "29",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.170.68/31",
+    "Subnet": "40.120.170.72/30",
     "Region": "malaysiawest",
     "Service": "",
-    "SubnetSize": "31",
+    "SubnetSize": "30",
     "CloudProvider": "Azure"
   },
   {
@@ -138173,6 +138313,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.143.0.0/17",
+    "Region": "japaneast",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "13.71.128.0/19",
     "Region": "japaneast",
     "Service": "",
@@ -141309,10 +141456,10 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.135.120/31",
+    "Subnet": "40.120.135.120/30",
     "Region": "italynorth",
     "Service": "",
-    "SubnetSize": "31",
+    "SubnetSize": "30",
     "CloudProvider": "Azure"
   },
   {
@@ -141498,10 +141645,10 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "172.133.0.0/17",
+    "Subnet": "172.133.0.0/16",
     "Region": "italynorth",
     "Service": "",
-    "SubnetSize": "17",
+    "SubnetSize": "16",
     "CloudProvider": "Azure"
   },
   {
@@ -144074,6 +144221,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.236.0/24",
+    "Region": "israelcentral",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "57.164.0.0/17",
     "Region": "israelcentral",
     "Service": "",
@@ -146328,6 +146482,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.231.0/24",
+    "Region": "indiasouthcentral",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "57.157.92.0/24",
     "Region": "indiasouthcentral",
     "Service": "",
@@ -147407,6 +147568,13 @@
   },
   {
     "Subnet": "57.150.218.0/23",
+    "Region": "germanywc",
+    "Service": "AzureStorage",
+    "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.163.136.0/23",
     "Region": "germanywc",
     "Service": "AzureStorage",
     "SubnetSize": "23",
@@ -148799,6 +148967,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.167.0.0/17",
+    "Region": "germanywc",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "13.104.144.224/27",
     "Region": "germanywc",
     "Service": "",
@@ -149478,7 +149653,14 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.61.192/31",
+    "Subnet": "57.157.61.192/30",
+    "Region": "germanywc",
+    "Service": "",
+    "SubnetSize": "30",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.157.61.196/31",
     "Region": "germanywc",
     "Service": "",
     "SubnetSize": "31",
@@ -152495,31 +152677,24 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.27.128/27",
+    "Subnet": "57.157.27.128/26",
+    "Region": "eastus3",
+    "Service": "",
+    "SubnetSize": "26",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.157.27.192/27",
     "Region": "eastus3",
     "Service": "",
     "SubnetSize": "27",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.27.160/28",
-    "Region": "eastus3",
-    "Service": "",
-    "SubnetSize": "28",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.27.176/29",
+    "Subnet": "57.157.27.224/29",
     "Region": "eastus3",
     "Service": "",
     "SubnetSize": "29",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "57.157.27.184/31",
-    "Region": "eastus3",
-    "Service": "",
-    "SubnetSize": "31",
     "CloudProvider": "Azure"
   },
   {
@@ -152779,6 +152954,13 @@
     "Region": "eastus2euap",
     "Service": "PowerBI",
     "SubnetSize": "28",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "74.151.101.0/26",
+    "Region": "eastus2euap",
+    "Service": "PowerBI",
+    "SubnetSize": "26",
     "CloudProvider": "Azure"
   },
   {
@@ -153553,6 +153735,13 @@
   },
   {
     "Subnet": "57.150.206.0/23",
+    "Region": "eastus2euap",
+    "Service": "AzureStorage",
+    "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.163.124.0/23",
     "Region": "eastus2euap",
     "Service": "AzureStorage",
     "SubnetSize": "23",
@@ -156885,6 +157074,13 @@
   },
   {
     "Subnet": "52.123.193.0/24",
+    "Region": "eastus2euap",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "52.123.238.0/24",
     "Region": "eastus2euap",
     "Service": "",
     "SubnetSize": "24",
@@ -161000,6 +161196,34 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "172.151.132.128/27",
+    "Region": "eastus2",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "172.151.132.160/29",
+    "Region": "eastus2",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "172.176.17.40/29",
+    "Region": "eastus2",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "172.176.17.64/27",
+    "Region": "eastus2",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "20.44.16.112/28",
     "Region": "eastus2",
     "Service": "AzureResourceManager",
@@ -163073,6 +163297,13 @@
   },
   {
     "Subnet": "9.135.0.0/17",
+    "Region": "eastus2",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "9.157.128.0/17",
     "Region": "eastus2",
     "Service": "",
     "SubnetSize": "17",
@@ -177625,6 +177856,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.164.0.0/17",
+    "Region": "eastus",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "9.169.0.0/17",
     "Region": "eastus",
     "Service": "",
@@ -180243,31 +180481,38 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.104.0/27",
+    "Subnet": "57.157.104.0/25",
     "Region": "eastus",
     "Service": "",
-    "SubnetSize": "27",
+    "SubnetSize": "25",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.104.32/28",
+    "Subnet": "57.157.104.128/28",
     "Region": "eastus",
     "Service": "",
     "SubnetSize": "28",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.104.48/29",
+    "Subnet": "57.157.104.144/29",
     "Region": "eastus",
     "Service": "",
     "SubnetSize": "29",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.104.56/30",
+    "Subnet": "57.157.104.152/30",
     "Region": "eastus",
     "Service": "",
     "SubnetSize": "30",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "57.157.104.156/31",
+    "Region": "eastus",
+    "Service": "",
+    "SubnetSize": "31",
     "CloudProvider": "Azure"
   },
   {
@@ -186305,6 +186550,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.234.0/24",
+    "Region": "denmarkeast",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "70.152.222.0/24",
     "Region": "denmarkeast",
     "Service": "",
@@ -187275,6 +187527,13 @@
     "Region": "chilec",
     "Service": "ActionGroup",
     "SubnetSize": "30",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "9.140.0.0/17",
+    "Region": "chilec",
+    "Service": "",
+    "SubnetSize": "17",
     "CloudProvider": "Azure"
   },
   {
@@ -190176,6 +190435,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.239.0/24",
+    "Region": "centraluseuap",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "52.141.224.0/20",
     "Region": "centraluseuap",
     "Service": "",
@@ -192906,6 +193172,34 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.132.115.72/29",
+    "Region": "centralus",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "9.132.115.96/27",
+    "Region": "centralus",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "9.132.118.8/29",
+    "Region": "centralus",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "9.132.118.64/27",
+    "Region": "centralus",
+    "Service": "AzureSecurityCenter",
+    "SubnetSize": "27",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "20.15.210.128/26",
     "Region": "centralus",
     "Service": "AzureSecurityCenter",
@@ -195406,6 +195700,13 @@
   },
   {
     "Subnet": "9.133.0.0/17",
+    "Region": "centralus",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "9.149.0.0/17",
     "Region": "centralus",
     "Service": "",
     "SubnetSize": "17",
@@ -199115,17 +199416,17 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.46.0/29",
+    "Subnet": "57.157.46.0/28",
     "Region": "centralus",
     "Service": "",
-    "SubnetSize": "29",
+    "SubnetSize": "28",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "57.157.46.8/30",
+    "Subnet": "57.157.46.16/29",
     "Region": "centralus",
     "Service": "",
-    "SubnetSize": "30",
+    "SubnetSize": "29",
     "CloudProvider": "Azure"
   },
   {
@@ -214242,6 +214543,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "9.173.0.0/17",
+    "Region": "canadacentral",
+    "Service": "",
+    "SubnetSize": "17",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "13.71.160.0/19",
     "Region": "canadacentral",
     "Service": "",
@@ -214676,21 +214984,14 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.186.128/29",
+    "Subnet": "40.120.186.128/27",
     "Region": "canadacentral",
     "Service": "",
-    "SubnetSize": "29",
+    "SubnetSize": "27",
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.186.136/30",
-    "Region": "canadacentral",
-    "Service": "",
-    "SubnetSize": "30",
-    "CloudProvider": "Azure"
-  },
-  {
-    "Subnet": "40.120.186.140/31",
+    "Subnet": "40.120.186.160/31",
     "Region": "canadacentral",
     "Service": "",
     "SubnetSize": "31",
@@ -221627,6 +221928,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.230.0/24",
+    "Region": "belgiumcentral",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "57.171.64.0/24",
     "Region": "belgiumcentral",
     "Service": "",
@@ -221634,10 +221942,10 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "74.152.0.0/17",
+    "Subnet": "74.152.0.0/16",
     "Region": "belgiumcentral",
     "Service": "",
-    "SubnetSize": "17",
+    "SubnetSize": "16",
     "CloudProvider": "Azure"
   },
   {
@@ -222845,6 +223153,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.235.0/24",
+    "Region": "austriaeast",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "52.253.203.0/24",
     "Region": "austriaeast",
     "Service": "",
@@ -222866,10 +223181,10 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "74.148.0.0/17",
+    "Subnet": "74.148.0.0/16",
     "Region": "austriaeast",
     "Service": "",
-    "SubnetSize": "17",
+    "SubnetSize": "16",
     "CloudProvider": "Azure"
   },
   {
@@ -230979,10 +231294,17 @@
     "CloudProvider": "Azure"
   },
   {
-    "Subnet": "40.120.179.80/30",
+    "Subnet": "40.120.179.80/29",
     "Region": "australiaeast",
     "Service": "",
-    "SubnetSize": "30",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "40.120.179.88/31",
+    "Region": "australiaeast",
+    "Service": "",
+    "SubnetSize": "31",
     "CloudProvider": "Azure"
   },
   {
@@ -232771,6 +233093,13 @@
     "CloudProvider": "Azure"
   },
   {
+    "Subnet": "52.123.233.0/24",
+    "Region": "australiacentral2",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
     "Subnet": "52.143.218.0/24",
     "Region": "australiacentral2",
     "Service": "",
@@ -234228,6 +234557,13 @@
   },
   {
     "Subnet": "52.111.248.0/24",
+    "Region": "australiacentral",
+    "Service": "",
+    "SubnetSize": "24",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "52.123.232.0/24",
     "Region": "australiacentral",
     "Service": "",
     "SubnetSize": "24",
@@ -332532,6 +332868,20 @@
     "Region": "",
     "Service": "",
     "SubnetSize": "20",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "52.123.230.0/23",
+    "Region": "",
+    "Service": "",
+    "SubnetSize": "23",
+    "CloudProvider": "Azure"
+  },
+  {
+    "Subnet": "52.123.232.0/21",
+    "Region": "",
+    "Service": "",
+    "SubnetSize": "21",
     "CloudProvider": "Azure"
   },
   {

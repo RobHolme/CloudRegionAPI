@@ -11347,6 +11347,13 @@
     "CloudProvider": "Azure China"
   },
   {
+    "Subnet": "40.72.57.240/29",
+    "Region": "",
+    "Service": "AzureManagedGrafana",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure China"
+  },
+  {
     "Subnet": "40.162.74.60/30",
     "Region": "",
     "Service": "AzureManagedGrafana",
@@ -11355,6 +11362,13 @@
   },
   {
     "Subnet": "40.162.74.72/29",
+    "Region": "",
+    "Service": "AzureManagedGrafana",
+    "SubnetSize": "29",
+    "CloudProvider": "Azure China"
+  },
+  {
+    "Subnet": "40.162.180.216/29",
     "Region": "",
     "Service": "AzureManagedGrafana",
     "SubnetSize": "29",
