@@ -294,6 +294,13 @@
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
+    "Subnet": "178.110.64.0/18",
+    "Region": "eu-madrid-1",
+    "Service": "OCI",
+    "SubnetSize": "18",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
     "Subnet": "79.72.20.0/23",
     "Region": "eu-madrid-1",
     "Service": "OSN",
@@ -550,13 +557,6 @@
     "Region": "eu-amsterdam-1",
     "Service": "OCI",
     "SubnetSize": "19",
-    "CloudProvider": "Oracle Cloud (OCI)"
-  },
-  {
-    "Subnet": "140.204.84.0/23",
-    "Region": "eu-amsterdam-1",
-    "Service": "OCI",
-    "SubnetSize": "23",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -1645,7 +1645,21 @@
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
+    "Subnet": "40.203.128.0/17",
+    "Region": "us-sanjose-1",
+    "Service": "OCI",
+    "SubnetSize": "17",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
     "Subnet": "64.181.224.0/19",
+    "Region": "us-sanjose-1",
+    "Service": "OCI",
+    "SubnetSize": "19",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "129.38.128.0/19",
     "Region": "us-sanjose-1",
     "Service": "OCI",
     "SubnetSize": "19",
@@ -1813,6 +1827,13 @@
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
+    "Subnet": "129.148.165.0/26",
+    "Region": "us-sanjose-1",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
     "Subnet": "129.148.166.0/23",
     "Region": "us-sanjose-1",
     "Service": "OSN",
@@ -1901,6 +1922,13 @@
     "Region": "ap-hyderabad-1",
     "Service": "OCI",
     "SubnetSize": "20",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "129.203.0.0/17",
+    "Region": "ap-hyderabad-1",
+    "Service": "OCI",
+    "SubnetSize": "17",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -2146,6 +2174,13 @@
     "Region": "ca-montreal-1",
     "Service": "OSN",
     "SubnetSize": "21",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "51.170.150.0/23",
+    "Region": "me-jeddah-1",
+    "Service": "OCI",
+    "SubnetSize": "23",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -2531,6 +2566,27 @@
     "Region": "eu-milan-1",
     "Service": "OCI",
     "SubnetSize": "20",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.12.8.0/21",
+    "Region": "eu-milan-1",
+    "Service": "OCI",
+    "SubnetSize": "21",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.12.16.0/20",
+    "Region": "eu-milan-1",
+    "Service": "OCI",
+    "SubnetSize": "20",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.12.32.0/19",
+    "Region": "eu-milan-1",
+    "Service": "OCI",
+    "SubnetSize": "19",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -2979,6 +3035,13 @@
     "Region": "uk-london-1",
     "Service": "OSN",
     "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "51.170.192.0/18",
+    "Region": "eu-frankfurt-1",
+    "Service": "OCI",
+    "SubnetSize": "18",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -3647,6 +3710,13 @@
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
+    "Subnet": "170.198.0.0/16",
+    "Region": "ap-mumbai-1",
+    "Service": "OCI",
+    "SubnetSize": "16",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
     "Subnet": "207.135.16.0/23",
     "Region": "ap-mumbai-1",
     "Service": "OCI",
@@ -3903,6 +3973,13 @@
     "Region": "me-riyadh-1",
     "Service": "OBJECT_STORAGE",
     "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.80.0/23",
+    "Region": "me-riyadh-1",
+    "Service": "OSN",
+    "SubnetSize": "23",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -4295,6 +4372,20 @@
     "Region": "eu-paris-1",
     "Service": "OCI",
     "SubnetSize": "19",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "92.7.32.0/19",
+    "Region": "eu-paris-1",
+    "Service": "OCI",
+    "SubnetSize": "19",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "92.7.64.0/18",
+    "Region": "eu-paris-1",
+    "Service": "OCI",
+    "SubnetSize": "18",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -5303,6 +5394,13 @@
     "Region": "ap-sydney-1",
     "Service": "OSN",
     "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "128.89.0.0/16",
+    "Region": "us-phoenix-1",
+    "Service": "OCI",
+    "SubnetSize": "16",
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
@@ -7434,6 +7532,69 @@
     "CloudProvider": "Oracle Cloud (OCI)"
   },
   {
+    "Subnet": "149.118.160.0/26",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.160.128/25",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.161.192/26",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.162.0/23",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.164.0/22",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.168.0/22",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.168.0/22",
+    "Region": "ap-kulai-2",
+    "Service": "OBJECT_STORAGE",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.172.128/25",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "149.118.178.0/23",
+    "Region": "ap-kulai-2",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
     "Subnet": "129.38.64.0/18",
     "Region": "sa-bogota-1",
     "Service": "OCI",
@@ -8262,6 +8423,293 @@
   {
     "Subnet": "192.22.240.0/23",
     "Region": "sa-riodejaneiro-2",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.248.0/21",
+    "Region": "eu-turin-1",
+    "Service": "OCI",
+    "SubnetSize": "21",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "92.4.208.0/20",
+    "Region": "eu-turin-1",
+    "Service": "OCI",
+    "SubnetSize": "20",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.224.0/26",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.224.128/25",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.225.192/26",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.226.0/23",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.228.0/22",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.232.0/22",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.232.0/22",
+    "Region": "eu-turin-1",
+    "Service": "OBJECT_STORAGE",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.240.0/23",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "84.8.242.128/25",
+    "Region": "eu-turin-1",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.128.0/19",
+    "Region": "ap-chennai-1",
+    "Service": "OCI",
+    "SubnetSize": "19",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.160.0/26",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.160.128/25",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.161.192/26",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.162.0/23",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.164.0/22",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.168.0/22",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.168.0/22",
+    "Region": "ap-chennai-1",
+    "Service": "OBJECT_STORAGE",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.172.128/25",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "168.110.176.0/23",
+    "Region": "ap-chennai-1",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.64.0/19",
+    "Region": "us-columbus-1",
+    "Service": "OCI",
+    "SubnetSize": "19",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.96.0/26",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.96.128/25",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.97.192/26",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.98.0/23",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.100.0/22",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.104.0/22",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.104.0/22",
+    "Region": "us-columbus-1",
+    "Service": "OBJECT_STORAGE",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.108.128/25",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "157.137.112.0/23",
+    "Region": "us-columbus-1",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.128.0/19",
+    "Region": "ap-pathumthani-2",
+    "Service": "OCI",
+    "SubnetSize": "19",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "134.70.52.0/22",
+    "Region": "ap-pathumthani-2",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "134.70.52.0/22",
+    "Region": "ap-pathumthani-2",
+    "Service": "OBJECT_STORAGE",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.160.0/26",
+    "Region": "ap-pathumthani-2",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.160.128/25",
+    "Region": "ap-pathumthani-2",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.161.192/26",
+    "Region": "ap-pathumthani-2",
+    "Service": "OSN",
+    "SubnetSize": "26",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.162.0/23",
+    "Region": "ap-pathumthani-2",
+    "Service": "OSN",
+    "SubnetSize": "23",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.164.0/22",
+    "Region": "ap-pathumthani-2",
+    "Service": "OSN",
+    "SubnetSize": "22",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.172.128/25",
+    "Region": "ap-pathumthani-2",
+    "Service": "OSN",
+    "SubnetSize": "25",
+    "CloudProvider": "Oracle Cloud (OCI)"
+  },
+  {
+    "Subnet": "137.23.176.0/23",
+    "Region": "ap-pathumthani-2",
     "Service": "OSN",
     "SubnetSize": "23",
     "CloudProvider": "Oracle Cloud (OCI)"
